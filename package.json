@@ -26,7 +26,7 @@
   "author": "qntm",
   "license": "MIT",
   "devDependencies": {
-    "glob": "14.0.6",
+    "glob": "15.0.14",
     "safe-code-point": "^3.0.0",
     "standard": "^17.0.0"
   },
